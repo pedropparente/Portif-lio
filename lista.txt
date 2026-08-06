@@ -1,0 +1,28 @@
+Portifólio Pedro Parente
+
+-------------------------------------------------
+
+1- Header
+    1.1 - Colocar meu nome, no lado Direito. ✅
+    1.2 - Colocar "Sobre mim", "Projetos" e "Contato". ✅
+
+-------------------------------------------------
+
+2 - Conteudo do Portifólio
+    2.1 - Ao abrir Portifólio -> Foto minha, meu nome, um breve resumo. ✅
+    2.2 - Ao descer a pagina -> Falar um pouco sobre mim. ✅
+        2.2.1 - linguagens que eu programo. ✅
+        2.2.2 - Falar sobre o que eu quero com a programação, porque escolhi a programação, area de trabalho que desejo atuar. ✅
+    2.3 - Projetos feitos
+        2.3.1 - Colocar imagens, titulo, descrição e linguagens utilizadas. ✅
+    2.4 - Redes sociais e contatos ✅
+        2.4.1 - Instagram, github e linkedin. ✅
+    
+3 - Rodapé 
+    3.1 - "Desenvolvido por Pedro Parente". ✅
+
+-------------------------------------------------
+
+Tema do Portifólio:
+    Tema mais escuro. ✅
+    Fonte: Branco ✅
